@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "id": "savecal.vice",
+  "name": "saveCal",
+  "description": "GTA VI Story Mode toolkit for Xbox. Review your save and stage individual changes in ViceExchange.",
+  "icon": "gauge",
+  "theme": "sunset",
+  "listing": "both",
+  "metrics": [
+    "funds",
+    "chapter",
+    "progress",
+    "vehicles"
+  ],
+  "actions": [
+    "health",
+    "armour",
+    "refuelVehicles",
+    "mapReveal",
+    "relationship"
+  ],
+  "scopes": [
+    "player.vitals.health",
+    "appearance.equipment.armour",
+    "vehicles.records.fuel",
+    "world.fog.areas",
+    "player.partner.relationship"
+  ],
+  "priority": 0
+}
